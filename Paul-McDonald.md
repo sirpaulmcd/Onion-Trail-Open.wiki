@@ -13,7 +13,7 @@
 
 ### Player
 - Player controls, health, and animations
-- Life and respawn system
+- Life, respawn, and player states system
 - Interactable system
 - Checkpoint system
 - Dialogue system 
