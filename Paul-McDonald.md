@@ -8,9 +8,10 @@
 - GameManagement
     - GameSession, PlayerManager, and related scripts
 - UIManagement
-    - CanvasManager, HUD, DialogueManager and related scripts
+    - CanvasManager, DialogueManager, and related scripts
 
 ### Infrastructure 
+- HUD (Heads up display)
 - CarryRigidBodies system and related scripts
 - Life, and respawn system
 - Checkpoint system
