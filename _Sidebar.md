@@ -8,7 +8,7 @@
 - [Lifting System]()
 - [Dialogue System]()
 
-### Contributions
+### Contributors
 - [Bassem Younis](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Bassem-Younis)
 - [Cameron Davies](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Cameron-Davies)
 - [Derek McDonald](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Derek-McDonald)
