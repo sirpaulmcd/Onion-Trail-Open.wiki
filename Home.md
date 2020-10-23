@@ -12,6 +12,7 @@ Work as a team to:
 - Fight feral plant monsters
 - Complete gardening tasks on each level to clear overgrowth
 - Solve puzzles 
+
 Emphasis on coop experience
 - Necessitate teamwork
 - Incentivize trolling
