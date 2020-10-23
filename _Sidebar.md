@@ -2,10 +2,10 @@
 - [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
 
 ### Implemented Features
-- [Lifting]()
+- [Basic Weapons]()
 - [CarryRigidBodies System]()
 - [Life and Respawn System]()
-- [Basic Weapons]()
+- [Lifting System]()
 - [Dialogue System]()
 
 ### Contributions
