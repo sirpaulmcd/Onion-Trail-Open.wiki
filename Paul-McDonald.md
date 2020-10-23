@@ -1,29 +1,28 @@
 ## Contributions
 
-### Management Systems
-- SceneManagement
-    - SceneUtilities, SceneChanger, Parricide, and related scripts
-- EventManagement
-    - EventManager and related scripts
-- GameManagement
-    - GameSession, PlayerManager, and related scripts
-- UIManagement
-    - CanvasManager, DialogueManager, and related scripts
+### Management
+- Scene management systems (SceneUtilities, SceneChanger, Parricidem, and related scripts)
+- Event management system (EventManager and related scripts)
+- Game management systems (GameSession, PlayerManager, and related scripts)
+- UI management system (CanvasManager and related scripts)
 
 ### Infrastructure 
 - HUD (Heads up display)
-- CarryRigidBodies system and related scripts
-- Life, and respawn system
-- Checkpoint system
-- Interactable system
+- CarryRigidBodies system
 - SphereCaster
 
 ### Player
-- Player controls and animations
-- PlayerHealth, player states, PlayerTeleporter and related scripts
+- Player controls, health, and animations
+- Life, and respawn system
+- Interactable system
+- Checkpoint system
+- Dialogue system 
 
 ### Mechanics
-- Lifting system and related scripts
-- WeaponSelector and related scripts
-- Pitfall trap
+- Lifting system
+- WeaponSelector system and basic weapons
+
+### Traps
+- Pitfall
+- Spikes
 
