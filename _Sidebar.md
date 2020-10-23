@@ -3,6 +3,10 @@
 
 ### Implemented Features
 - [Lifting]()
+- [CarryRigidBodies System]()
+- [Life and Respawn System]()
+- [Basic Weapons]()
+- [Dialogue System]()
 
 ### Contributions
 - [Bassem Younis](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Bassem-Younis)
