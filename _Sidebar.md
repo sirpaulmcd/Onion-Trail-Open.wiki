@@ -1,5 +1,4 @@
-### Home
-- [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
+### [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
 
 ### Contributions
 - [Bassem Younis](https://github.com/byounis)
