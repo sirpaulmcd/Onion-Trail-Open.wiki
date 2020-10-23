@@ -1,5 +1,9 @@
 ## Role
-Project lead (Coder) 
+Project lead
+- Coder
+- Game Design
+- Sound Design
+- Animations
 
 ## Contributions
 
