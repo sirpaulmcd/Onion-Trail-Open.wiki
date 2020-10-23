@@ -1,6 +1,7 @@
 Home
+- [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
 
-Contribution
+### Contributions
 - [Bassem Younis](https://github.com/byounis)
 - [Cameron Davies](https://github.com/MegaFooby)
 - [Derek McDonald](https://github.com/NewDonkCity)
