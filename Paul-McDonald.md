@@ -1,3 +1,6 @@
+## Role
+Project lead (Coder) 
+
 ## Contributions
 
 ### Management
