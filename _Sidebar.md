@@ -1,4 +1,4 @@
-Home
+### Home
 - [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
 
 ### Contributions
