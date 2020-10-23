@@ -3,7 +3,7 @@
 ### Squad lives
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/769319380663402536/769344799001018408/show_checkpoint.gif" />
+<img src="https://cdn.discordapp.com/attachments/769319380663402536/769344799001018408/show_checkpoint.gif" />
 </p>
 
 - Players share a set of lives. Lives only decrement when all players die.
@@ -14,7 +14,8 @@
 ### Incapacitation
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/769319380663402536/769344829632544798/show_incapacitation.gif" />
+<img src="https://cdn.discordapp.com/attachments/769319380663402536/769346897700847646/show_incapacitation_1.gif" />
+<img src="https://cdn.discordapp.com/attachments/769319380663402536/769346909739417630/show_incapacitation_2.gif" />
 </p>
 
 - Players that drop to zero health become incapacitated for a short period of time before dying.
