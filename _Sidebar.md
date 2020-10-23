@@ -1,4 +1,4 @@
-### Home
+### Main
 - [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
 
 ### Implemented Features
