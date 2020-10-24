@@ -3,7 +3,7 @@
 ### Squad lives
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769344799001018408/show_checkpoint.gif" />
+<img src="https://media.giphy.com/media/By9ZnuxyZgiaJO9Ukb/giphy.gif" />
 </p>
 
 - Players share a set of lives. Lives only decrement when all players die.
@@ -13,14 +13,9 @@
 
 ### Incapacitation
 
-![fasdf](https://cdn.discordapp.com/attachments/769319380663402536/769346897700847646/show_incapacitation_1.gif)
-
 <p align="center">
-
-
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769346897700847646/show_incapacitation_1.gif" />
-
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769347513344851989/show_incapacitation_2.gif.gif" />
+<img src="https://media.giphy.com/media/uz2Y5eA8iSq3bh2Lqv/giphy.gif" />
+<img src="https://media.giphy.com/media/5lEvc6ogaXsyPfcphs/giphy.gif" />
 </p>
 
 - Players that drop to zero health become incapacitated for a short period of time before dying.
@@ -30,7 +25,7 @@
 ### Respawning
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769348625234395166/show_pit_respawn.gif" />
+<img src="https://media.giphy.com/media/jDZrENtOTFiYnJ9weN/giphy.gif" />
 </p>
 
 - Players that fall off of the map are respawned onto the last piece of stable ground they have touched.
