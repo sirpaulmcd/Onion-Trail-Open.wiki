@@ -22,7 +22,7 @@
 - Incapacitated players are paralyzed and must wait for assistance.
 - Incapacitated players can be revived through lifting. If neglected, they die.
 
-### Respawning
+### Ledge Respawning
 
 <p align="center">
 <img src="https://media.giphy.com/media/jDZrENtOTFiYnJ9weN/giphy.gif" />
