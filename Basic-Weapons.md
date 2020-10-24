@@ -1,7 +1,7 @@
 
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769341202184929310/show_basicmelee.gif" />
+<img src="https://media.giphy.com/media/H1YJKGdyLjqSWdbkm5/giphy.gif" />
 <br />
 Basic melee weapon instantiated and swung in front of the player
 </p>
@@ -9,7 +9,7 @@ Basic melee weapon instantiated and swung in front of the player
 
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769341214620516362/show_basicattack.gif" />
+<img src="https://media.giphy.com/media/zpKHHKOk49xD0FKylr/giphy.gif" />
 <br />
 Basic ranged weapon shoots projectile.
 </p>
@@ -17,7 +17,7 @@ Basic ranged weapon shoots projectile.
 
 
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/769319380663402536/769341313959067648/show_directionalaim.gif" />
+<img src="https://media.giphy.com/media/RfOB7sFo1jLuLfGkke/giphy.gif" />
 <br />
 Holding down right click or using the right stick on the gamepad allows for precise aim. 
 </p>
