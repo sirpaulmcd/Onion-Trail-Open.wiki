@@ -13,8 +13,13 @@
 
 ### Incapacitation
 
+![fasdf](https://cdn.discordapp.com/attachments/769319380663402536/769346897700847646/show_incapacitation_1.gif)
+
 <p align="center">
+
+
 <img src="https://cdn.discordapp.com/attachments/769319380663402536/769346897700847646/show_incapacitation_1.gif" />
+
 <img src="https://cdn.discordapp.com/attachments/769319380663402536/769347513344851989/show_incapacitation_2.gif.gif" />
 </p>
 
