@@ -15,7 +15,7 @@ Project lead
 
 ### Infrastructure 
 - HUD (Heads up display)
-- CarryRigidBodies system
+- CarryRigidbody system
 - SphereCaster
 
 ### Player
