@@ -19,7 +19,7 @@ Project lead
 - Health System
 - HUD (Heads up display) System
 - Interactable System
-- Life and Respawn System
+- Life and Respawn System (related to Game Management)
 - Lifting System
 - WarAndPeace System
 
