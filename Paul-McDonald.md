@@ -1,6 +1,6 @@
 ## Role
 Project lead
-- Coder
+- Programming
 - Game Design
 - Sound Design
 - Animations
@@ -8,28 +8,21 @@ Project lead
 ## Contributions
 
 ### Management
-- Scene management systems (SceneUtilities, SceneChanger, Parricidem, and related scripts)
-- Event management system (EventManager and related scripts)
-- Game management systems (GameSession, PlayerManager, and related scripts)
-- UI management system (CanvasManager and related scripts)
+- Event Management (EventManager and related scripts)
+- Game Management (GameSession, PlayerManager, and related scripts)
+- Scene Management (SceneUtilities, SceneChanger, Parricider, and related scripts)
+- UI Management (CanvasManager and related scripts)
 
-### Infrastructure 
-- HUD (Heads up display)
-- CarryRigidbody system
-- SphereCaster
+### Systems
+- CarryRigidbody System
+- Dialogue System
+- Health System
+- HUD (Heads up display) System
+- Interactable System
+- Life and Respawn System
+- Lifting System
+- WarAndPeace System
 
-### Player
-- Player controls, health, and animations
-- Life, respawn, and player states system
-- Interactable system
-- Checkpoint system
-- Dialogue system 
-
-### Mechanics
-- Lifting system
-- WeaponSelector system and basic weapons
-
-### Traps
-- Pitfall
-- Spikes
-
+### Other
+- Player controls and animations
+- Enemy AI
