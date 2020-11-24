@@ -9,5 +9,7 @@ Many games need a health system. This game needs a health system that:
 - Plays animation/particle effects upon death
 
 <p align="center">
-    <img src="https://media.giphy.com/media/o6khUKMV6FOeKzN3Cr/giphy.gif" />
+<img src="https://media.giphy.com/media/o6khUKMV6FOeKzN3Cr/giphy.gif" />
+<br />
+Death effects
 </p>
