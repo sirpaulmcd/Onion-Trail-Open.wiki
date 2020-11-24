@@ -9,7 +9,7 @@ Project lead
 
 ### Management
 - Event Management (EventManager and related scripts)
-- Game Management (GameSession, PlayerManager, and related scripts)
+- Player Management (PlayerManager, Player, and related scripts)
 - Scene Management (SceneUtilities, SceneChanger, Parricider, and related scripts)
 - UI Management (CanvasManager and related scripts)
 
