@@ -14,13 +14,13 @@ Project lead
 - UI Management (CanvasManager and related scripts)
 
 ### Systems
-- CarryRigidbody System
-- Dialogue System
-- Health System
-- Interactable System
-- Life and Respawn System
-- Lifting System
-- WarAndPeace System
+- [CarryRigidbody System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/CarryRigidbody-System)
+- [Dialogue System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Dialogue-System)
+- [Health System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Health-System)
+- [Interactable System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Interactable-System)
+- [Life and Respawn System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Life-and-Respawn-System)
+- [Lifting System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Lifting-System)
+- [WarAndPeace System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/WarAndPeace-System)
 
 ### Other
 - Player controls and animations
