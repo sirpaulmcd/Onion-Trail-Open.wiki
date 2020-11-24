@@ -17,9 +17,8 @@ Project lead
 - CarryRigidbody System
 - Dialogue System
 - Health System
-- HUD (Heads up display) System
 - Interactable System
-- Life and Respawn System (related to Game Management)
+- Life and Respawn System
 - Lifting System
 - WarAndPeace System
 
@@ -27,3 +26,5 @@ Project lead
 - Player controls and animations
 - Enemy AI
 - Camera movement
+- UI menus
+- HUD (Heads up display)
