@@ -1,4 +1,3 @@
-# WarAndPeace System
 The WarAndPeace System is a generic software architecture for implementing a variety of weapons, obstacles, and items in the Unity game engine.
 Since healing is fundamentally the same as dealing damage, it works alongside the Health System to lower **or raise** health points.
 The entire system is open source.
