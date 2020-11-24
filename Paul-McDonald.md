@@ -26,3 +26,4 @@ Project lead
 ### Other
 - Player controls and animations
 - Enemy AI
+- Camera movement
