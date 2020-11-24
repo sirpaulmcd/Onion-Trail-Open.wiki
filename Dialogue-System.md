@@ -1,10 +1,10 @@
+The dialogue system:
+- Instantiates dialogue prefab to canvas when called
+- Allows for different fonts, text sizes, typing speeds, typing sounds
+- Allows players to skip the typing sequence
+
 <p align="center">
 <img src="https://media.giphy.com/media/afmULSsZRqMkZDUuB7/giphy.gif" />
 <br>
 The dialogue system allows players to talk to NPCs in a traditional way.
 </p>
-
-The dialogue system:
-- Instantiates dialogue prefab to canvas when called
-- Allows for different fonts, text sizes, typing speeds, typing sounds
-- Allows players to skip the typing sequence
