@@ -1,6 +1,6 @@
 The lifting system allows players to lift, throw, and drop certain objects. 
 
-Lifting mechanics
+Lifting mechanics:
 - Lifters
    - Cannot do other actions (i.e. interacting or attacking) while lifting
    - Can throw what they are holding at any time
