@@ -3,7 +3,7 @@
 ### Squad lives
 
 <p align="center">
-<img src="https://media.giphy.com/media/By9ZnuxyZgiaJO9Ukb/giphy.gif" />
+<img src="https://drive.google.com/uc?export=view&id=1bdbXphV4jUAFNk2V2unf5EbJ1SElO6Ie" />
 </p>
 
 - Players share a set of lives. Lives only decrement when all players die.
@@ -14,8 +14,8 @@
 ### Incapacitation
 
 <p align="center">
-<img src="https://media.giphy.com/media/uz2Y5eA8iSq3bh2Lqv/giphy.gif" />
-<img src="https://media.giphy.com/media/5lEvc6ogaXsyPfcphs/giphy.gif" />
+<img src="https://drive.google.com/uc?export=view&id=1hX-F2o-IA42GFZZNaH9CIHItpYQ3q3NV" />
+<img src="https://drive.google.com/uc?export=view&id=1BMtXXuLHqzmlLYs27BuA2NkVwbhAKnmM" />
 </p>
 
 - Players that drop to zero health become incapacitated for a short period of time before dying.
@@ -25,7 +25,7 @@
 ### Ledge Respawning
 
 <p align="center">
-<img src="https://media.giphy.com/media/jDZrENtOTFiYnJ9weN/giphy.gif" />
+<img src="https://drive.google.com/uc?export=view&id=1t22lvSLgq5byxeHOBVqPk8Ktw4swPdye" />
 </p>
 
 - Players that fall off of the map are respawned onto the last piece of stable ground they have touched.
