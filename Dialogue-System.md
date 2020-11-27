@@ -4,7 +4,7 @@ The dialogue system:
 - Allows players to skip the typing sequence
 
 <p align="center">
-<img src="https://media.giphy.com/media/afmULSsZRqMkZDUuB7/giphy.gif" />
+<img src="https://drive.google.com/uc?export=view&id=12v_Aves1dnVk6rOfnwpMWgc49uEciaV1" />
 <br>
 The dialogue system allows players to talk to NPCs in a traditional way.
 </p>
