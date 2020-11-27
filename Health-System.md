@@ -5,13 +5,13 @@ Many games need a health system. This game needs a health system that:
 - Plays animation/particle effects upon death
 
 <p align="center">
-<img src="https://media.giphy.com/media/oJvFcoxJ9bwBGobqa7/giphy.gif" />
+<img src="https://drive.google.com/uc?export=view&id=13kUpW-xw4C9tfZqa-cnKditL7JmIWkpW" />
 <br />
 Health bar listens to events
 </p>
 
 <p align="center">
-<img src="https://media.giphy.com/media/o6khUKMV6FOeKzN3Cr/giphy.gif" />
+<img src="https://drive.google.com/uc?export=view&id=1Nqi5chOd4tbppdt09rU-t7N0O3hnxaUq" />
 <br />
 Death effects
 </p>
