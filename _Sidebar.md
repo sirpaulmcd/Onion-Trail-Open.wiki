@@ -1,5 +1,5 @@
 ### Main
-- [Home](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki)
+- [Home](https://github.com/sirpaulmcd/Onion-Trail-Open/wiki)
 
 ### Implemented Features
 - [CarryRigidbody System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/CarryRigidbody-System)
@@ -14,8 +14,6 @@
 - [Bassem Younis](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Bassem-Younis)
 - [Cameron Davies](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Cameron-Davies)
 - [Derek McDonald](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Derek-McDonald)
-- [Evan Tucker](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Evan-Tucker)
-- [Jacob Budzis](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Matt-Grierson)
 - [Matt Grierson](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Matt-Grierson)
 - [Patrick Watt](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Patrick-Watt)
 - [Paul McDonald](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Paul-McDonald)
