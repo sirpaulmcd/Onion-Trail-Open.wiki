@@ -7,11 +7,11 @@ Project lead
 
 ## Contributions
 
-### Management
-- Event Management (EventManager and related scripts)
-- Player Management (PlayerManager, Player, and related scripts)
-- Scene Management (SceneUtilities, SceneChanger, Parricider, and related scripts)
-- UI Management (CanvasManager and related scripts)
+### Infrastructure
+- Game Manager
+- Event Manager
+- Player Manager
+- UI Manager
 
 ### Systems
 - [CarryRigidbody System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/CarryRigidbody-System)
@@ -20,6 +20,7 @@ Project lead
 - [Interactable System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Interactable-System)
 - [Life and Respawn System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Life-and-Respawn-System)
 - [Lifting System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Lifting-System)
+- [Oregon Trail System] (Vehicle traversal and prompts)
 - [WarAndPeace System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/WarAndPeace-System)
 
 ### Other
