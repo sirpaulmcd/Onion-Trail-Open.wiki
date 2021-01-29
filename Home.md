@@ -14,7 +14,7 @@ Plant Satan has covered the world in overgrowth! The overgrowth brings feral pla
 Work as a team to:
 - Manage resources
 - Make decisions (Oregon Trail style prompts)
-- Platform to overcome obstacles/traps)
+- Platform to overcome obstacles/traps
 - Fight feral plant monsters
 - Solve puzzles 
 
