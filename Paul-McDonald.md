@@ -20,7 +20,7 @@ Project lead
 - [Interactable System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Interactable-System)
 - [Life and Respawn System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Life-and-Respawn-System)
 - [Lifting System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/Lifting-System)
-- [Oregon Trail System] (Vehicle traversal and prompts)
+- Oregon Trail System (Vehicle traversal and prompts)
 - [WarAndPeace System](https://github.com/sirpaulmcd/Elite-Gardening-Squad-Open/wiki/WarAndPeace-System)
 
 ### Other
