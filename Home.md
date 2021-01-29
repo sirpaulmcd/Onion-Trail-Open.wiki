@@ -1,5 +1,9 @@
 Welcome to the Onion Trail wiki!
 
+<p align="center">
+    <img src="https://drive.google.com/uc?export=view&id=1GaLC6hhl2YzEAVW8VAayTU1mcvflAZOB" />
+</p>
+
 ### Status
 This project, formally known as Elite Gardening Squad, is currently in the "proof of concept" phase. Still fairly early in development. Although, updates are committed to the private repo on a weekly basis. 
 
