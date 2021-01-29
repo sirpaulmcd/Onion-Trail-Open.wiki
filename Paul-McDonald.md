@@ -27,5 +27,4 @@ Project lead
 - Player controls and animations
 - Enemy AI
 - Camera movement
-- UI menus
-- HUD (Heads up display)
+- UI
