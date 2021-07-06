@@ -6,6 +6,12 @@ Onion Trail is partly inspired by a classic video game called Oregon Trial. In O
 
 In Onion Trail, players will travel from point A to B on a tractor. While they are traveling, they will be faced with prompts and events that manipulate their resources. Many prompts take place inside the vehicle. However, some prompts require the player to leave the vehicle and beat a level.
 
+<p align="center">
+<img src="https://sirpaulmcd.com/assets/images/onion-trail/oregon-trail-system/basic-prompts.gif?raw=true" />
+<br>
+Road Travel and Prompts
+</p>
+
 ![preview gif](https://sirpaulmcd.com/assets/images/onion-trail/oregon-trail-system/basic-prompts.gif?raw=true)
 
 The prompt system is set up such that all new prompts can be created and set up entirely through Unity's inspector rather than having to edit code.
